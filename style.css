@@ -1,0 +1,161 @@
+/* General */
+
+body{
+    margin:40px 5%;
+    background:#f3f3f3;
+    font-family:Georgia, serif;
+}
+
+/* Logo */
+
+.logo{
+    display:block;
+    margin:auto;
+    width:350px;
+}
+
+/* Navigation */
+
+nav{
+    background:#333;
+    margin:30px 0;
+    border-radius:15px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    padding:20px;
+}
+
+nav li{
+    margin:0 20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:32px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#F4CE14;
+}
+
+/* Banner */
+
+.banner{
+    background-image:url("banner.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    padding:50px;
+    border-radius:20px;
+    margin-bottom:30px;
+    animation:fadeIn 1.5s;
+}
+
+.banner h1{
+    font-size:60px;
+}
+
+.banner p{
+    width:70%;
+    font-size:20px;
+    line-height:1.7;
+}
+
+/* Cards */
+
+.cards{
+    display:flex;
+    gap:25px;
+}
+
+.card{
+    background:#f5e7d5;
+    padding:20px;
+    border-radius:20px;
+    flex:1;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.card h2{
+    font-size:42px;
+}
+
+.card img{
+    width:100%;
+    margin:15px 0;
+    transition:.4s;
+}
+
+.card img:hover{
+    transform:scale(1.05);
+}
+
+.card p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+.card a{
+    display:inline-block;
+    margin-top:15px;
+}
+
+.hours{
+    list-style:none;
+    text-align:center;
+    padding:0;
+    line-height:2;
+}
+
+/* Footer */
+
+footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:50px;
+}
+
+.footer-left img{
+    width:90px;
+}
+
+.footer-right{
+    width:50%;
+}
+
+.footer-right hr{
+    margin-bottom:10px;
+}
+
+.footer-right p{
+    text-align:right;
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
